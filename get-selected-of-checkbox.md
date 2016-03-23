@@ -2,8 +2,8 @@
 
 `java
 function getOptions(){
-	var options = "";
-    var r = document.getElementsByName("cbx1");  
+    var options = "";
+    var r = document.getElementsByName("cbx");  
     for(var i=0; i<r.length; i++){
     	if(r[i].checked){
     		options = options + r[i].value + ","
