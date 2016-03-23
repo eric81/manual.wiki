@@ -1,5 +1,5 @@
 //获取选中的投票选项
-`
+`java
 function getOptions(){
 	var options = "";
     var r = document.getElementsByName("cbx1");  
