@@ -1,5 +1,5 @@
 //获取选中的投票选项
-`javascript function getOptions(){
+```javascript function getOptions(){
 	var options = "";
     var r = document.getElementsByName("cbx1");  
     for(var i=0; i<r.length; i++){
@@ -10,4 +10,4 @@
     
     return options;
 }
-`
+```
