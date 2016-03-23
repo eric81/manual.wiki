@@ -7,8 +7,11 @@
 ## 停止weblocgic：
 
 查看后台进程
+
 ＃ps -ef|grep weblogic 如：
+
 root    28596 28558  2 16:10 pts/1    00:00:18 /opt/Oracle/Middleware/jr。。。。。。。。。
+
 root    28880 28778  0 16:22 pts/2    00:00:00 grep weblogic
 
 杀后台进程 ：# kill -9 28596 即可
