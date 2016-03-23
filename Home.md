@@ -4,8 +4,8 @@
 1. 执行nohup ./startWebLogic.sh &（nohup的作用是让weblogic启动在后台运行）
 1. 查看启动日志：tail -f nohup.out
 
-停止weblocgic：
-命令 ./stopWebLogic 一般情况很难关闭，需要杀掉后台进程（经常这样）
+## 停止weblocgic：
+
 查看后台进程
 ＃ps -ef|grep weblogic 如：
 root    28596 28558  2 16:10 pts/1    00:00:18 /opt/Oracle/Middleware/jr。。。。。。。。。
