@@ -1,0 +1,24 @@
+## javascript方式
+
+```javascript
+function checkVote(){
+	var selected = [];
+    var r = document.getElementsByName("v<%=iVoteID%>");
+    var k = 0;
+    for(var i=0; i<r.length; i++){
+    	if(r[i].checked){
+    		selected[k] = r[i];
+    		k++;
+    	}
+    }
+    alert(selected.length);
+    if(selected.length == 0){
+       alert("请选择投票!");
+       return false;
+    }else{
+    	alert(selected[0].value);
+    }
+    
+    return true;
+}
+```
