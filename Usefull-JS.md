@@ -1,4 +1,4 @@
-# 常用js
+# 常用JS
 
 1. a标签提交form表单
 <a href="javascript:document:formName.submit();">确定</a>
