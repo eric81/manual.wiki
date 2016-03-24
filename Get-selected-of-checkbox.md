@@ -29,9 +29,11 @@ function checkVote(){
 ```javascript
 function check() {
 	var selected= [];
+
 	$('input[name="cbx"]:checked').each(function() {
 		selected.push($(this).val());
 	});
+
 	if (selected.length != 20) {
 		alert("选择数必须为20个；目前已选择 " + selected.length + " 个");
 		return false;
