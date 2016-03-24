@@ -5,7 +5,7 @@
 1. 端口占用：lsof -i:80  kill -9 112
 
 ## Web
-1. [获取checkbox被选中项](Get selected of checkbox)
 1. [常用JS](Usefull JS)
+1. [获取checkbox被选中项](Get selected of checkbox)
 
 ## Java
