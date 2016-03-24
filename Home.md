@@ -6,6 +6,6 @@
 
 ## Web
 1. [常用JS](Usefull JS)
-1. [获取checkbox被选中项](Get selected of checkbox)
+1. [获取checkbox选中项](Get selected of checkbox)
 
 ## Java
