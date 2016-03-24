@@ -27,5 +27,14 @@ function checkVote(){
 
 ## jquery方式
 ```javascript
-
+	function check() {
+		var chk_value1 = [];
+		$('input[name="cbx1"]:checked').each(function() {
+			chk_value1.push($(this).val());
+		});
+		if (chk_value1.length != 20) {
+			outAlert("选择数必须为20个；目前已选择 " + chk_value1.length + " 个");
+			return false;
+		}
+	}
 ```
