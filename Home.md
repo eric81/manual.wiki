@@ -4,6 +4,6 @@
 1. [linux启停weblogic](Start and stop weblogic in linux)
 
 ## Web
-1. [获取](Get selected of checkbox)
+1. [获取checkbox被选中项](Get selected of checkbox)
 
 ## Java
