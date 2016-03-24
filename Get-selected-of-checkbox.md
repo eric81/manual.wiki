@@ -1,3 +1,5 @@
+# 获取checkbox中被选中的选项
+
 ## javascript方式
 
 ```javascript
