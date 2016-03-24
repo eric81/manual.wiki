@@ -24,3 +24,8 @@ function checkVote(){
     return true;
 }
 ```
+
+## jquery方式
+```javascript
+
+```
