@@ -1,6 +1,6 @@
 * 时间格式化
 ```javascript
-function formatTime(obj, IsMi) {
+function formatTime(obj) {
 	var myDate = new Date(obj);
 	var year = myDate.getFullYear();
 	var month = ("0" + (myDate.getMonth() + 1)).slice(-2);
