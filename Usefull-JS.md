@@ -6,7 +6,7 @@
 ```
 1. 按钮调用JS
 ```html
-<input type="button" value="button onClick="javascript:window.location.href='/oper.do?id=${id}' " >
+<input type="button" value="button onClick="javascript:window.location.href='' " >
 ```
 1. jquery获取下拉框选中
 ```javascript
