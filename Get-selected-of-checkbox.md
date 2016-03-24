@@ -4,7 +4,7 @@
 
 ```javascript
 function checkVote(){
-	var selected = [];
+    var selected = [];
     var r = document.getElementsByName("v<%=iVoteID%>");
     var k = 0;
     for(var i=0; i<r.length; i++){
