@@ -36,5 +36,6 @@ function check() {
 		alert("选择数必须为20个；目前已选择 " + selected.length + " 个");
 		return false;
 	}
+        return true;
 }
 ```
