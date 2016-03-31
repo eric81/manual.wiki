@@ -8,5 +8,5 @@
 1. nginx.exe -s stop
 1. nginx.exe -s quit
 
-### 重新载入
+## 重新载入
 * nginx.exe -s reload
