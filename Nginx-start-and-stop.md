@@ -1,7 +1,6 @@
 # windows
 
-1. 启动
-
+1. 启动、
 * start nginx
 * nginx.exe
 
