@@ -15,7 +15,7 @@
 
 ## 启动
 
-    * 查看进程 ps -ef | grep nginx
+    * 查看进程  ```ps -ef | grep nginx```
 
 　　* 从容停止   ```kill -QUIT 110```
 
