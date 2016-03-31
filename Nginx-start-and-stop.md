@@ -17,11 +17,11 @@
 
     ps -ef | grep nginx
 
-　　* 从容停止   kill -QUIT 主进程号
+　　* 从容停止   ```kill -QUIT 110```
 
-　　* 快速停止   kill -TERM 主进程号
+　　* 快速停止   kill -TERM 110
 
-　　1. 强制停止  kill -9 主进程号
+　　* 强制停止   kill -9 110
 
 ## 停止
 
