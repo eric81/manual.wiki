@@ -14,7 +14,8 @@
 # Linux
 
 ## 启动
-* sbin/nginx
+* ```sbin/nginx```
+
 ## 停止
 * 查看进程   ```ps -ef |grep nginx```
 * 从容停止   ```kill -quit 110```
