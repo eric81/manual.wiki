@@ -12,3 +12,9 @@
 * nginx.exe -s reload
 
 # Linux
+
+## 启动
+
+## 停止
+
+## 重新载入
