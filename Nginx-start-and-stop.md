@@ -14,9 +14,6 @@
 # Linux
 
 ## 启动
-
-    * 查看进程  ```ps -ef | grep nginx```
-
 　　* 从容停止   ```kill -QUIT 110```
 
 　　* 快速停止   kill -TERM 110
