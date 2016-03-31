@@ -10,3 +10,5 @@
 
 ## 重新载入
 * nginx.exe -s reload
+
+# Linux
