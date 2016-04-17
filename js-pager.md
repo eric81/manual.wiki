@@ -1,3 +1,5 @@
+## js
+
 ```javascript
 function showPager(page, pageCount) {
 	$("#pager").html("");
