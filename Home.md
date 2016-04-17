@@ -14,3 +14,4 @@
 ## Spring
 
 ## Nginx
+1. 启停
