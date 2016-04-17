@@ -1,4 +1,4 @@
-## scroll js
+``## scroll js
 
 ```javascript
 
@@ -57,49 +57,3 @@ Scroll.prototype = {
 };
 
 ## use in html
-
-```html
-
-<!DOCTYPE html>
-<html>
-<head lang="en">
-    <meta charset="UTF-8">
-    <title></title>
-	<style>
-	.pa {
-		height: 220px;
-		overflow: hidden;
-	}
-	</style>
-</head>
-<body>
-	<div id="parentDiv" class="pa">
-		<ul id="sonDiv"></ul>
-	</div>
-
-<script type="text/javascript" src="http://forum.home.news.cn/static/zonglitiwen/js/jquery.min.js"></script>
-<script type="text/javascript" src="scroll.js"></script>
-<script type="text/javascript">
-$(function(){
-	var scl = new Scroll({
-		pap:$('#parentDiv'),
-		son:$('#sonDiv'),
-		speed:0.5,
-		dataUrl:"http://forum.home.news.cn/api/post/thread.do?tid=137095995&ps=5"
-	});
-	
-	scl.getdata(handleData);
-	scl.start();
-});
-
-function handleData(data){
-	var replys = data.replys, html = '';
-	for(var i = 0;i<replys.length;i++){
-		html += '<li >' + '<img src="http://tpic.home.news.cn/userIcon/l/'+replys[i].userName+'"/>@'+replys[i].userName+'：'+replys[i].content+'</li>';
-	}
-	return html;
-}
-</script>
-</body>
-</html>
-```
