@@ -58,3 +58,5 @@ function showNumPager(page, pageCount) {
 	}
 }
 ```
+
+## use in html
