@@ -2,7 +2,7 @@
 
 ## Linux
 1. [启停weblogic](Start and stop weblogic in linux)：nohup ./startWebLogic.sh &
-1. 端口占用：lsof -i:80  kill -9 112
+1. 端口占用：`lsof -i:80  kill -9 112`
 
 ## Web
 1. [常用JS](Usefull JS)
