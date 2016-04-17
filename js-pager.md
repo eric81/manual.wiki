@@ -59,4 +59,21 @@ function showNumPager(page, pageCount) {
 }
 ```
 
-## use in html
+## use in js
+```javascript
+function threadShow(page){
+    thread(tid, page, 9, true, function(thread) {
+        pageCount = thread.replyPageCount;
+        var replys = thread.replys;
+        $("#replys").html("");
+        $.each(replys, function(index, reply) {
+        	var contentHtml = "<li><div class='user-icon'><img src='http://tpic.home.news.cn/userIcon/l/"
+				+ reply.userName + "'></div><h3>" + reply.userName
+				+ "</h3><p>" + reply.content + "</p></li>";
+            $("#replys").append(contentHtml);
+        });
+        
+        showPager(page, pageCount);
+    });
+}
+```
