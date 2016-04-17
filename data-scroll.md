@@ -2,9 +2,7 @@
 
 ```javascript
 
-
-
-```var Scroll = function(param){
+var Scroll = function(param){
 	this.config = this.initConfig(param);
 	this.son = this.config.son;
 	this.pap = this.config.pap;
