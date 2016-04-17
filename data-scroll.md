@@ -1,7 +1,6 @@
 ## scroll js
 
 ```javascript
-
 var Scroll = function(param){
 	this.config = this.initConfig(param);
 	this.son = this.config.son;
@@ -9,7 +8,6 @@ var Scroll = function(param){
 	this.speed = this.config.speed;
 	this.scrollY = 0;
 	this.hover = false;
-	this.dataUrl=this.config.dataUrl;
 };
 Scroll.prototype = {
 	initConfig:function(param){
@@ -45,10 +43,10 @@ Scroll.prototype = {
 			self.scrollWindow();
 		});
 	},
-	getdata:function(callback){
+	getdata:function(callback, dataUrl){
 		var sn = this.son;
 		var parnt = this.pap;
-		$.get(this.dataUrl, function(data){
+		$.get(dataUrl, function(data){
 			var html = callback(data);
 			sn.empty().append(html);
 			parnt.append(sn.clone());
@@ -56,7 +54,6 @@ Scroll.prototype = {
 	}
 };
 ```
-
 ## use in html
 
 ```html
