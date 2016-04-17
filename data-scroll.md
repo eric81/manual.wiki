@@ -81,11 +81,10 @@ $(function(){
 	var scl = new Scroll({
 		pap:$('#parentDiv'),
 		son:$('#sonDiv'),
-		speed:0.5,
-		dataUrl:"http://forum.home.news.cn/api/post/thread.do?tid=137095995&ps=5"
+		speed:0.5
 	});
 	
-	scl.getdata(handleData);
+	scl.getdata(handleData, "http://forum.home.news.cn/api/post/thread.do?tid=137095995&ps=5");
 	scl.start();
 });
 
