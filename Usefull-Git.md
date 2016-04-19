@@ -3,5 +3,6 @@
    `git fetch origin master:temp`
 
 1. 合并某个分支上的单个commit到master
-   `git checkout master`
-   `git cherry-pick 62ecb3`
+   `git checkout master
+    git cherry-pick 62ecb3
+   `
