@@ -26,4 +26,4 @@
 1. [常用Git命令](Usefull Git)
 
 ## Maven
-1. [Maven发布项目时不发布Maven依赖的Jar包](Maven scope)
+1. [不发布Maven依赖的Jar包](Maven scope)
