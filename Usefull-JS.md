@@ -13,3 +13,6 @@
 $("#select  option:selected").text();   //选中的文本
 $("#select").val();    //选中值
 ```
+
+* 父窗口刷新子窗口内容
+`document.getElementById("ff").contentWindow.location.href = "index.html"`
