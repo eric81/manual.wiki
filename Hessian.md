@@ -44,6 +44,6 @@ JAVA客户端使用步骤：
 ```java
        HessianProxyFactory factory = new HessianProxyFactory();
        WztSynService wztSynService = (WztSynService) factory.create(WztSynService.class,infURL);
-      【注】infURL为服务端接口服务地址
 ```
+      【注】infURL为服务端接口服务地址
 4、调用接口方法
