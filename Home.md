@@ -30,3 +30,4 @@
 1. [不发布Maven依赖的Jar包](Maven scope)
 
 ## IDE
+1. [eclipse](Eclipse)
