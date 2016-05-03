@@ -6,13 +6,13 @@ Hessian是二进制的web service协议，官方网站提供Java、Flash/Flex、
 
 JAVA服务端使用步骤：
 
-1. 导入Hessian的Jar包
+1)导入Hessian的Jar包
 
-1. 设计接口
+2)设计接口
 
-1. 实现接口：必须继承HessianServlet，接口参数对象必须实现序列化
+3)实现接口：必须继承HessianServlet，接口参数对象必须实现序列化
 
-1. 配置web.xml
+4)配置web.xml
 
 ```xml
  <servlet>
@@ -36,8 +36,8 @@ JAVA服务端使用步骤：
 ```
 
  【注】参数home-api为接口定义，参数home-class为接口实现
-
-  5.部署发布
+  
+  5)部署发布
 
 JAVA客户端使用步骤：
 
