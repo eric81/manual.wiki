@@ -13,6 +13,7 @@ JAVA服务端使用步骤：
 1. 实现接口：必须继承HessianServlet，接口参数对象必须实现序列化
 
 1. 配置web.xml
+
 ```xml
  <servlet>
   <servlet-name>WztAdaptorService</servlet-name>
@@ -33,6 +34,7 @@ JAVA服务端使用步骤：
   <url-pattern>/service</url-pattern>
  </servlet-mapping>
 ```
+
  【注】参数home-api为接口定义，参数home-class为接口实现
 
 1. 部署发布
