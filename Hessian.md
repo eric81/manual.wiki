@@ -29,14 +29,12 @@ JAVA服务端使用步骤：
    <param-value>com.mapabc.wzt.adapt.inf.WztSynService</param-value>
   </init-param>
  </servlet>
+//参数home-api为接口定义，参数home-class为接口实现
  <servlet-mapping>
   <servlet-name>WztAdaptorService</servlet-name>
   <url-pattern>/service</url-pattern>
  </servlet-mapping>
-```
-
- 【注】参数home-api为接口定义，参数home-class为接口实现
-  
+``` 
   5)部署发布
 
 JAVA客户端使用步骤：
