@@ -7,6 +7,8 @@
 ## Windows
 1. 端口占用 `netstat -ano |findstr 80` `taskkill /f /pid 110`
 
+## Java
+
 ## Web
 1. [常用JS](Usefull JS)
 1. [Usefull JSTL](Usefull JSTL)
@@ -14,8 +16,6 @@
 1. [时间处理](Time in js)
 1. [数据滚动](data scroll)
 1. [分页JS](js pager)
-
-## Java
 
 ## Spring
 
