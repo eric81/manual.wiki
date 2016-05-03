@@ -33,12 +33,14 @@ JAVA服务端使用步骤：
  </servlet-mapping>
 ```
  【注】参数home-api为接口定义，参数home-class为接口实现
-5、部署发布
+1. 部署发布
 
 JAVA客户端使用步骤：
-1、导入Hessian的Jar包
-2、导入服务端接口原型Jar包
-3、获得服务端接口：
+1. 导入Hessian的Jar包
+
+1. 导入服务端接口原型Jar包
+
+1. 获得服务端接口：
        HessianProxyFactory factory = new HessianProxyFactory();
        WztSynService wztSynService = (WztSynService) factory.create(WztSynService.class,infURL);
 
