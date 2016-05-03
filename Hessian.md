@@ -5,10 +5,10 @@
 Hessian是二进制的web service协议，官方网站提供Java、Flash/Flex、Python、C++、.NET C#等实现。Hessian和Axis、XFire都能实现web service方式的远程方法调用，区别是Hessian是二进制协议，Axis、XFire则是SOAP协议，所以从性能上说Hessian远优于后两者，并且Hessian的JAVA使用方法非常简单。Hessian由于没有WSDL这种服务描述文件去对实现进行规定，似乎更适合内部分布式系统之间的交互，对外提供服务还是使用后两者更体面些。
 
 JAVA服务端使用步骤：
-1、导入Hessian的Jar包
-2、设计接口
-3、实现接口：必须继承HessianServlet，接口参数对象必须实现序列化
-4、配置web.xml
+1. 导入Hessian的Jar包
+1. 设计接口
+1. 实现接口：必须继承HessianServlet，接口参数对象必须实现序列化
+1. 配置web.xml
  <servlet>
   <servlet-name>WztAdaptorService</servlet-name>
   <servlet-class>
