@@ -14,29 +14,6 @@ JAVA服务端使用步骤：
 
 1. 配置web.xml
 
-```xml
- <servlet>
-  <servlet-name>WztAdaptorService</servlet-name>
-  <servlet-class>
-   com.caucho.hessian.server.HessianServlet
-  </servlet-class>
-  <init-param>
-   <param-name>home-class</param-name>
-   <param-value>com.mapabc.wzt.adapt.inf.impl.WztSynServiceImpl</param-value>
-  </init-param>
-  <init-param>
-   <param-name>home-api</param-name>
-   <param-value>com.mapabc.wzt.adapt.inf.WztSynService</param-value>
-  </init-param>
- </servlet>
- <servlet-mapping>
-  <servlet-name>WztAdaptorService</servlet-name>
-  <url-pattern>/service</url-pattern>
- </servlet-mapping>
-```
-
- 【注】参数home-api为接口定义，参数home-class为接口实现
-
 1. 部署发布
 
 JAVA客户端使用步骤：
