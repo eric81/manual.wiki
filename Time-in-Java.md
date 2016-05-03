@@ -1,4 +1,5 @@
-## JAVA中将UTC时间转换为本地时间的方法，其他的时区转换与此类似。
+## UTC时间转换为本地时间
+> JAVA中将UTC时间转换为本地时间的方法，其他的时区转换与此类似。
 ```java
 public static String utc2Local(String utcTime, String utcTimePatten,
    String localTimePatten) {
