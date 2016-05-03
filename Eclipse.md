@@ -30,5 +30,7 @@
 &JAVA类搜索：Ctrl + Shift + T
 
 ## 环境变量的设置
+
 ![classpath](http://img1.ph.126.net/aaBhHIU3fA9Zxzll3kgS1Q==/6597407316727064381.jpg)
+
 Window->Refernces->Java->Build Path->Classpath Variables
