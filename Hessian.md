@@ -45,9 +45,8 @@ JAVA客户端使用步骤：
 
 1. 获得服务端接口：
 ```java
+   //infURL为服务端接口服务地址
    HessianProxyFactory factory = new HessianProxyFactory();
    AAAService sv = (AAAService) factory.create(AAAService.class,infURL);
 ```
-   【注】infURL为服务端接口服务地址
-
-4、调用接口方法
+1. 调用接口方法
