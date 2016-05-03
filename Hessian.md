@@ -41,8 +41,9 @@ JAVA客户端使用步骤：
 1. 导入服务端接口原型Jar包
 
 1. 获得服务端接口：
+```java
        HessianProxyFactory factory = new HessianProxyFactory();
        WztSynService wztSynService = (WztSynService) factory.create(WztSynService.class,infURL);
-
       【注】infURL为服务端接口服务地址
+```
 4、调用接口方法
