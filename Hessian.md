@@ -39,14 +39,14 @@ JAVA服务端使用步骤：
 
 JAVA客户端使用步骤：
 
-1. 导入Hessian的Jar包
+1)导入Hessian的Jar包
 
-1. 导入服务端接口原型Jar包
+2)导入服务端接口原型Jar包
 
-1. 获得服务端接口：
+3)获得服务端接口：
 ```java
    //infURL为服务端接口服务地址
    HessianProxyFactory factory = new HessianProxyFactory();
    AAAService sv = (AAAService) factory.create(AAAService.class,infURL);
 ```
-1. 调用接口方法
+4)调用接口方法
