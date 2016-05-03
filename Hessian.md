@@ -15,6 +15,7 @@ JAVA服务端使用步骤：
 4)配置web.xml
 
 ```xml
+ <!--参数home-api为接口定义，参数home-class为接口实现-->
  <servlet>
   <servlet-name>WztAdaptorService</servlet-name>
   <servlet-class>
@@ -29,7 +30,6 @@ JAVA服务端使用步骤：
    <param-value>com.mapabc.wzt.adapt.inf.WztSynService</param-value>
   </init-param>
  </servlet>
-<!--参数home-api为接口定义，参数home-class为接口实现-->
  <servlet-mapping>
   <servlet-name>WztAdaptorService</servlet-name>
   <url-pattern>/service</url-pattern>
