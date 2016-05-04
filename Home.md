@@ -1,8 +1,8 @@
 # 开发中常用的something
 
 ## Linux
-1. [启停weblogic](Start and stop weblogic in linux) `nohup ./startWebLogic.sh &`
 1. 端口占用 `lsof -i:80`  `kill -9 110`
+1. [启停weblogic](Start and stop weblogic in linux) `nohup ./startWebLogic.sh &`
 1. [Shell](Shell)
 
 ## Windows
