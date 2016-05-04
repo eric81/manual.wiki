@@ -1,7 +1,6 @@
-# 获取checkbox中被选中的选项
+###  获取checkbox中被选中的选项
 
-## javascript方式
-
+* javascript方式
 ```javascript
 function checkVote(){
     var selected = [];
@@ -25,7 +24,7 @@ function checkVote(){
 }
 ```
 
-## jquery方式
+* jquery方式
 ```javascript
 function check() {
 	var selected= [];
