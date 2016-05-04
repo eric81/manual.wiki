@@ -13,3 +13,8 @@ function formatTime(obj) {
 	return year + "-" + month + "-" + day + " " + h + ":" + m;
 }
 ```
+
+* 时间格式化JSTL
+```javascript
+<fmt:formatDate pattern="yyyy-MM-dd HH:mm" value="${time}" type="both" />
+```
