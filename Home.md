@@ -15,10 +15,10 @@
 ## Web
 1. [Usefull JS](Usefull JS)
 1. [数字处理](Math in web)
-1. [获取checkbox选中项](Get selected of checkbox)
 1. [时间处理](Time in web)
-1. [数据滚动](data scroll)
+1. [checkbox](Get selected of checkbox)
 1. [分页](js pager)
+1. [数据滚动](data scroll)
 
 ## Spring
 
