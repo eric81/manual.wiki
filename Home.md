@@ -16,7 +16,7 @@
 1. [Usefull JS](Usefull JS)
 1. [数字处理](Math in web)
 1. [时间处理](Time in web)
-1. [checkbox](checkbox)
+1. [checkbox](Checkbox)
 1. [分页](js pager)
 1. [数据滚动](data scroll)
 
