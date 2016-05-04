@@ -16,9 +16,9 @@
 1. [Usefull JS](Usefull JS)
 1. [Usefull JSTL](Usefull JSTL)
 1. [获取checkbox选中项](Get selected of checkbox)
-1. [JS时间处理](Time in js)
+1. [时间处理](Time in js)
 1. [数据滚动](data scroll)
-1. [JS分页](js pager)
+1. [分页](js pager)
 
 ## Spring
 
