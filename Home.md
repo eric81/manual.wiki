@@ -13,12 +13,12 @@
 1. [Hessian](Hessian)
 
 ## Web
-1. [常用JS](Usefull JS)
+1. [Usefull JS](Usefull JS)
 1. [Usefull JSTL](Usefull JSTL)
 1. [获取checkbox选中项](Get selected of checkbox)
-1. [时间处理](Time in js)
+1. [JS时间处理](Time in js)
 1. [数据滚动](data scroll)
-1. [分页JS](js pager)
+1. [JS分页](js pager)
 
 ## Spring
 
