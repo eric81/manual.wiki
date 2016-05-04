@@ -1,4 +1,4 @@
-* 时间格式化
+* 时间格式化JS
 ```javascript
 function formatTime(obj) {
 	var myDate = new Date(obj);
