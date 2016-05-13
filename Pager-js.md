@@ -1,3 +1,9 @@
+## html
+
+```html
+<div id="pager">
+```
+
 ## js
 
 ```javascript
@@ -76,7 +82,7 @@ function threadShow(page){
             $("#replys").append(contentHtml);
         });
         
-        showPager(page, pageCount);
+        showPager("pager", page, pageCount);
     });
 }
 ```
