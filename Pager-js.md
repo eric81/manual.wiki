@@ -8,6 +8,7 @@
 ## js
 
 ```javascript
+/* pagerID 为 显示分页的div的ID */
 function showPager(pagerID, page, pageCount) {
 	$("#" + pagerID).html("");
 	$("#" + pagerID).append("<a id='pre' href='javascript:void(0)' target='_self' data-id='first'>首页</a> &nbsp;");
