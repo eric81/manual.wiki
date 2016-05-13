@@ -1,14 +1,14 @@
 ## js
 
 ```javascript
-function showPager(page, pageCount) {
-	$("#pager").html("");
-	$("#pager").append("<a id='pre' href='javascript:void(0)' target='_self' data-id='first'>首页</a> &nbsp;");
-	$("#pager").append("<a id='pre' href='javascript:void(0)' target='_self' data-id='pre'>上一页</a> &nbsp;");
-	showNumPager(page, pageCount);
-	$("#pager").append("<a id='next' href='javascript:void(0)' target='_self' data-id='next'>下一页</a> &nbsp;");
-	$("#pager").append("<a id='pre' href='javascript:void(0)' target='_self' data-id='last'>尾页</a> &nbsp;");
-	$('.pager a').on('click', function() {
+function showPager(pagerID, page, pageCount) {
+	$("#" + pagerID).html("");
+	$("#" + pagerID).append("<a id='pre' href='javascript:void(0)' target='_self' data-id='first'>首页</a> &nbsp;");
+	$("#" + pagerID).append("<a id='pre' href='javascript:void(0)' target='_self' data-id='pre'>上一页</a> &nbsp;");
+	showNumPager(pagerID, page, pageCount);
+	$("#" + pagerID).append("<a id='next' href='javascript:void(0)' target='_self' data-id='next'>下一页</a> &nbsp;");
+	$("#" + pagerID).append("<a id='pre' href='javascript:void(0)' target='_self' data-id='last'>尾页</a> &nbsp;");
+	$("#" + pagerID + " a").on('click', function() {
 		var pgnm = $(this).attr("data-id");
 		switch (pgnm) {
 		case 'first':
@@ -38,7 +38,7 @@ function showPager(page, pageCount) {
 	});
 }
 
-function showNumPager(page, pageCount) {
+function showNumPager(pagerID, page, pageCount) {
 	var start = page - 2;
 	if(start < 1){
 		start = 1;
@@ -48,12 +48,15 @@ function showNumPager(page, pageCount) {
 		end = pageCount + 1;
 		start = end - 5;
 	}
+	if(start < 1){
+		start = 1;
+	}
 	var i = start;
 	for(i = start; i < end; i++){
 		if(i == page){
-			$("#pager").append("<a class='currentPage' href='javascript:void(0)' target='_self' data-id='" + i + "'>" + i + "</a> &nbsp;");
+			$("#" + pagerID).append("<a class='currentPage' href='javascript:void(0)' target='_self' data-id='" + i + "'>" + i + "</a> &nbsp;");
 		}else{
-			$("#pager").append("<a href='javascript:void(0)' target='_self' data-id='" + i + "'>" + i + "</a> &nbsp;");
+			$("#" + pagerID).append("<a href='javascript:void(0)' target='_self' data-id='" + i + "'>" + i + "</a> &nbsp;");
 		}
 	}
 }
