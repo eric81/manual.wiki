@@ -103,7 +103,8 @@ function handleData(data){
 ```
 
 ## scroll js
-```
+
+```javascript
 function scroll(speed){
     var demo=document.getElementById("demo"); 
     var demo2=document.getElementById("demo2"); 
