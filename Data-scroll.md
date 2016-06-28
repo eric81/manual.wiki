@@ -1,6 +1,6 @@
 #jquery方式
 
-## scroll js
+## js
 
 ```javascript
 var Scroll = function(param){
@@ -104,7 +104,9 @@ function handleData(data){
 </html>
 ```
 
-## scroll js
+# 纯javascript方式
+
+## js
 
 ```javascript
 function scroll(speed){
