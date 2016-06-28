@@ -1,3 +1,5 @@
+#jquery方式
+
 ## scroll js
 
 ```javascript
