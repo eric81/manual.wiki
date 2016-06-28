@@ -101,3 +101,23 @@ function handleData(data){
 </script>
 </html>
 ```
+
+## scroll js
+```
+function scroll(speed){
+    var demo=document.getElementById("demo"); 
+    var demo2=document.getElementById("demo2"); 
+    var replys=document.getElementById("replys"); 
+    demo2.innerHTML=replys.innerHTML; 
+    function Marquee(){ 
+    	if(demo2.offsetHeight-demo.scrollTop<=0) 
+    		demo.scrollTop=0; 
+    	else{ 
+    		demo.scrollTop++; 
+    	} 
+    } 
+    var MyMar=setInterval(Marquee,speed); 
+    demo.onmouseover=function() {clearInterval(MyMar)}; 
+    demo.onmouseout=function() {MyMar=setInterval(Marquee,speed)};
+}
+```
