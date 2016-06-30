@@ -132,8 +132,8 @@ function handleData(data){
 <script type="text/javascript" src="http://forum.home.news.cn/static/js/jquery-1.10.2.js"></script>
 <script type="text/javascript">
 	$(function() {
-		var url = "http://forum.home.news.cn/api/post/thread.do?tid=139333848&ps=10&isDesc=true&callback=?";
-		$.getJSON(url, function(data){handleData(data)});
+		var url = "http://forum.home.news.cn/api/post/thread.do?tid=139333848&ps=10&isDesc=true";
+		$.get(url, function(data){handleData(data)}, "jsonp");
 	});
 
 	function handleData(data) {
