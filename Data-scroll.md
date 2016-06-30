@@ -111,7 +111,7 @@ function handleData(data){
 ```html
 <!DOCTYPE html>
 <head>
-<title>中国扶贫攻坚留言</title>
+<title>留言</title>
 <base target="_blank" />
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 <style>
