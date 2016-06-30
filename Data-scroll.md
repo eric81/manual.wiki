@@ -106,23 +106,98 @@ function handleData(data){
 
 # 纯javascript方式
 
-## js
+## code
 
-```javascript
-function scroll(speed){
-    var demo=document.getElementById("demo"); 
-    var demo2=document.getElementById("demo2"); 
-    var replys=document.getElementById("replys"); 
-    demo2.innerHTML=replys.innerHTML; 
-    function Marquee(){ 
-    	if(demo2.offsetHeight-demo.scrollTop<=0) 
-    		demo.scrollTop=0; 
-    	else{ 
-    		demo.scrollTop++; 
-    	} 
-    } 
-    var MyMar=setInterval(Marquee,speed); 
-    demo.onmouseover=function() {clearInterval(MyMar)}; 
-    demo.onmouseout=function() {MyMar=setInterval(Marquee,speed)};
+```html
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>中国扶贫攻坚留言</title>
+<base target="_blank" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<style>
+#pa {
+	overflow: hidden;
+	height: 320px;
+	width: 460px;
 }
+
+#pa li {
+	list-style-type: none;
+	padding: 5px 0px 10px 0px;
+	color: #333;
+	border-bottom: 1px dashed #999;
+	font: normal 14px/30px "微软雅黑";
+}
+
+#pa img {
+	float: left;
+	width: 36px;
+	height: 36px;
+	-moz-border-radius: 36px;
+	-webkit-border-radius: 36px;
+	border-radius: 36px;
+	padding: 0px 5px 0px 0px;
+}
+
+#pa li span {
+	font-weight: bold;
+	color: #d70016
+}
+</style>
+
+</head>
+<body>
+	<div id="pa">
+		<ul id="son"></ul>
+		<ul id="son2"></ul>
+	</div>
+
+<script type="text/javascript" src="http://forum.home.news.cn/static/js/jquery-1.10.2.js"></script>
+<script type="text/javascript">
+	$(function() {
+		var url = "http://forum.home.news.cn/api/post/thread.do?tid=139333848&ps=10&isDesc=true&callback=?";
+		$.getJSON(url, function(data){handleData(data)});
+	});
+
+	function handleData(data) {
+		var replys = data.replys;
+		$("#son").html("");
+		$.each(replys, function(index, reply) {
+			var us = reply.userName;
+			var content = reply.content;
+			content = content.replace(/<\/?[^>]*>/g, '');
+			$("#son").append(
+					"<li><img src='http://tpic.home.news.cn/userIcon/l/" + us + "'><span class='us'>@" + us
+							+ ": </span>" + content + "</li>");
+		})
+
+		if (replys.length > 5) {
+			scroll(80);
+		}
+	}
+	
+	function scroll(speed) {
+		var pa = document.getElementById("pa");
+		var son2 = document.getElementById("son2");
+		var son = document.getElementById("son");
+		son2.innerHTML = son.innerHTML;
+		function Marquee() {
+			if (son2.offsetHeight - pa.scrollTop <= 0)
+				pa.scrollTop = 0;
+			else {
+				pa.scrollTop++;
+			}
+		}
+		var MyMar = setInterval(Marquee, speed);
+		pa.onmouseover = function() {
+			clearInterval(MyMar)
+		};
+		pa.onmouseout = function() {
+			MyMar = setInterval(Marquee, speed)
+		};
+	}
+</script>
+</body>
+</html>
 ```
