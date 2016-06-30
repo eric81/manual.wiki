@@ -111,38 +111,15 @@ function handleData(data){
 ```html
 <!DOCTYPE html>
 <head>
-<title>留言</title>
+<title>中国扶贫攻坚留言</title>
 <base target="_blank" />
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 <style>
-#pa {
-	overflow: hidden;
-	height: 320px;
-	width: 460px;
-}
-
-#pa li {
-	list-style-type: none;
-	padding: 5px 0px 10px 0px;
-	color: #333;
-	border-bottom: 1px dashed #999;
-	font: normal 14px/30px "微软雅黑";
-}
-
-#pa img {
-	float: left;
-	width: 36px;
-	height: 36px;
-	-moz-border-radius: 36px;
-	-webkit-border-radius: 36px;
-	border-radius: 36px;
-	padding: 0px 5px 0px 0px;
-}
-
-#pa li span {
-	font-weight: bold;
-	color: #d70016
-}
+#pa {overflow:hidden; height:320px; width:460px;}
+#pa ul{margin:0; padding:0;}
+#pa li {list-style-type:none; padding:5px 0px 10px 0px; color:#333; border-bottom:1px dashed #999; font:normal 14px/30px "微软雅黑";}
+#pa img {float:left; width:36px; height:36px; border-radius:36px; padding:0px 5px 0px 0px;}
+#pa li span {font-weight: bold; color:#d70016}
 </style>
 
 </head>
