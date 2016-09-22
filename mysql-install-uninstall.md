@@ -1,4 +1,4 @@
-> linux mysql卸载、安装(rpm 方式)  
+linux mysql卸载、安装(rpm 方式)  
 
 ## 卸载
 
