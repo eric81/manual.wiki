@@ -35,3 +35,7 @@
 `service mysql start`
 `service mysql stop`
 
+## 更改编码
+
+1. 查询服务器编码信息
+`SHOW VARIABLES LIKE 'char%'`
