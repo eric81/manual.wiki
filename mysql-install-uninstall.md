@@ -3,15 +3,15 @@
 ## 卸载
 
 1. 检查mysql状态：service mysql status
-![dd](http://img1.ph.126.net/PKzZqWVnA5gY8zIJOEUmSA==/6631657103933402710.png)
+![img](http://img1.ph.126.net/PKzZqWVnA5gY8zIJOEUmSA==/6631657103933402710.png)
 1. 停止mysql：service mysq stop
 
 1. 查看已安装的mysql包：rpm -qa | grep -i mysql
-
+![img](http://img2.ph.126.net/qmDlFlR4TZpJ0sip_IbkYA==/6631775851189201922.png)
 1. 删除已安装的mysql包：rpm -ev 包名
 
 1. 查看mysq残余文件夹：find / -name mysql
-
+![img](http://img1.ph.126.net/hqwfqyIwiAS13_Rm_KqGHg==/6631783547770602037.png)
 1. 删除mysql残余文件夹
 
 ## 安装
