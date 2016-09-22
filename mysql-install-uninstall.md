@@ -14,10 +14,10 @@
 
 1. 删除mysql残余文件夹
 ## 安装
-	1.  安装server端：rpm -ivh ***.rpm
-             安装好后会随机生成root密码，保存在/root/.mysql_secret文件中
-        1.   启动mysql：/etc/rc.do/init.d/mysql start
-        1.   安装client端：rpm -ivh ***.rpm
-        1.   登陆mysql命令行：mysql -u root -p
-        1.   修改root密码：SET PASSWORD FOR 'root'@'localhost' = PASSWORD('newpass');
-        1.   授权远程登录：grant all PRIVILEGES on *.* to 'root' identified by 'password' WITH GRANT OPTION;
+1. 安装server端：rpm -ivh ***.rpm
+1. 安装好后会随机生成root密码，保存在/root/.mysql_secret文件中
+1. 启动mysql：/etc/rc.do/init.d/mysql start
+1. 安装client端：rpm -ivh ***.rpm
+1. 登陆mysql命令行：mysql -u root -p
+1. 修改root密码：SET PASSWORD FOR 'root'@'localhost' = PASSWORD('newpass');
+1. 授权远程登录：grant all PRIVILEGES on *.* to 'root' identified by 'password' WITH GRANT OPTION;
