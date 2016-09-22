@@ -3,7 +3,7 @@
 ## 卸载
 
 1. 检查mysql状态：service mysql status
-
+![dd](http://img1.ph.126.net/PKzZqWVnA5gY8zIJOEUmSA==/6631657103933402710.png)
 1. 停止mysql：service mysq stop
 
 1. 查看已安装的mysql包：rpm -qa | grep -i mysql
