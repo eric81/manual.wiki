@@ -19,7 +19,7 @@
 1. 安装server端：rpm -ivh ***.rpm
 
 1. 安装好后会随机生成root密码，保存在/root/.mysql_secret文件中
-
+![img](http://img1.ph.126.net/g5AJcmCdGPSEV9J9NpZIHA==/6631692288305486410.png)
 1. 启动mysql：/etc/rc.do/init.d/mysql start
 
 1. 安装client端：rpm -ivh ***.rpm
