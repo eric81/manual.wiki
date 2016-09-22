@@ -29,3 +29,8 @@
 1. 修改root密码：SET PASSWORD FOR 'root'@'localhost' = PASSWORD('newpass');
 
 1. 授权远程登录：grant all PRIVILEGES on *.* to 'root' identified by 'password' WITH GRANT OPTION;
+
+## 启停
+
+`service mysql start`
+`service mysql stop`
