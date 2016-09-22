@@ -1,6 +1,6 @@
-linux mysql卸载、安装(rpm 方式)  
+# linux mysql卸载、安装(rpm 方式)  
 
-# 卸载
+## 卸载
 	1. 检查mysql状态：service mysql status
         1. 停止mysql：service mysq stop
         1. 查看已安装的mysql包：rpm -qa | grep -i mysql
@@ -8,7 +8,7 @@ linux mysql卸载、安装(rpm 方式)
         1. 查看mysq残余文件夹：find / -name mysql
         1.  删除mysql残余文件夹
 
-# 安装
+## 安装
 	1.  安装server端：rpm -ivh ***.rpm
              安装好后会随机生成root密码，保存在/root/.mysql_secret文件中
         1.   启动mysql：/etc/rc.do/init.d/mysql start
