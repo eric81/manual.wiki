@@ -13,7 +13,9 @@
 1. 查看mysq残余文件夹：find / -name mysql
 
 1. 删除mysql残余文件夹
+
 ## 安装
+
 1. 安装server端：rpm -ivh ***.rpm
 1. 安装好后会随机生成root密码，保存在/root/.mysql_secret文件中
 1. 启动mysql：/etc/rc.do/init.d/mysql start
