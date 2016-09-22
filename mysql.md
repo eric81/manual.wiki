@@ -39,3 +39,6 @@
 
 1. 查询服务器编码信息
 `SHOW VARIABLES LIKE 'char%'`
+
+1. my.ini文件增加编码信息
+`character_set_server = utf8`
