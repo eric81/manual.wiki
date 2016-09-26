@@ -7,7 +7,7 @@ mvn archetype:create -DgroupId=com.aaa -DartifactId=hello-maven -DpackageName=co
 * 创建web项目
 
 ```
-mvn archetype:generate -DgroupId=com.eudemon.taurus -DartifactId=hello-maven-web2 -DarchetypeArtifactId=maven-archetype-webapp -DinteractiveMode=false
+mvn archetype:generate -DgroupId=com.aa -DartifactId=hello-maven-web2 -DarchetypeArtifactId=maven-archetype-webapp -DinteractiveMode=false
 ```
 
 * 生成Eclipse项目文件
