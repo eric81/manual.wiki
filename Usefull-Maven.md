@@ -21,4 +21,6 @@ mvn install:install-file -DgroupId=com.oracle -DartifactId=ojdbc -Dversion=11.2.
 ```
 
 * copy依赖的jar包到默认目录：target\dependency
-```dependency:copy-dependencies```
+```
+dependency:copy-dependencies
+```
