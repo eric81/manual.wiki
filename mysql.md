@@ -40,5 +40,5 @@
 1. 查询服务器编码信息
 `SHOW VARIABLES LIKE 'char%'`
 
-1. 配置文件my.ini增加编码信息
+1. 配置文件my.ini中的[mysqld]部分增加编码信息
 `character_set_server = utf8`
